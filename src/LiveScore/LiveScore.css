@@ -1,0 +1,235 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    animation: fadeIn 1s ease-out; /* Add fade-in animation to the body */
+}
+
+/* Live Score Title */
+.LiveScore {
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1680d6; /* Or any color you prefer */
+}
+
+/* Admin Form Container */
+.admin-form-container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    background: #f8f8f8;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s forwards 0.5s; /* Fade-in for form */
+}
+
+/* Form Inputs */
+.input-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="time"],
+input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    background-color: #f9f9f9;
+}
+
+input:focus {
+    border-color: #0066cc;
+    background-color: #eaf2ff;
+    outline: none;
+    box-shadow: 0 0 10px rgba(0, 102, 204, 0.5);
+}
+
+/* Submit Button */
+.submit-btn {
+    width: 100%;
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover {
+    background: #0056b3;
+}
+
+.submit-btn:active {
+    transform: translateY(1px); /* Button click effect */
+}
+
+/* Finished Matches Title */
+.finshed-matches {
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1680d6; /* Or any color you prefer */
+}
+
+/* Form Container Animation */
+div {
+    display: flex;
+    flex-direction: column;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    animation: fadeIn 1.5s forwards 0.8s; /* Fade-in animation for the form */
+}
+
+/* Input Fields */
+input {
+    padding: 12px;
+    margin: 5px 0 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    background-color: #f9f9f9;
+    width: 100%;
+    opacity: 0;
+    animation: fadeIn 1.5s forwards; /* Fade-in for inputs */
+}
+
+input:focus {
+    border-color: #0066cc;
+    background-color: #eaf2ff;
+    outline: none;
+    box-shadow: 0 0 10px rgba(0, 102, 204, 0.5);
+    transition: all 0.3s ease;
+}
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    border: none;
+    background-color: #0066cc;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    width: 100%;
+    opacity: 0;
+    animation: fadeIn 1.5s forwards 0.5s; /* Fade-in for buttons */
+}
+
+button:hover {
+    background-color: #0055aa;
+    transform: translateY(-3px); /* Button hover effect */
+}
+
+button:active {
+    transform: translateY(1px); /* Button click effect */
+}
+
+/* Sections */
+h3 {
+    color: #333;
+    font-size: 20px;
+    margin-bottom: 15px;
+    animation: slideIn 1s forwards 0.8s; /* Animation for sections */
+}
+
+h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #555;
+    opacity: 0;
+    animation: fadeIn 1.5s forwards 1s; /* Fade-in for smaller headers */
+}
+
+/* Form Layout */
+.input-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.input-group > div {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* Player/Bowler/Commentary Sections */
+div input {
+    margin-bottom: 10px;
+}
+
+button {
+    margin-bottom: 20px;
+}
+
+/* Player and Bowler Sections */
+h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    div {
+        padding: 15px;
+    }
+
+    .input-group {
+        flex-direction: column;
+    }
+
+    input {
+        font-size: 14px;
+    }
+
+    button {
+        padding: 8px 16px;
+    }
+}
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-30px);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+

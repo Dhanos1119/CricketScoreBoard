@@ -1,0 +1,103 @@
+/* Navbar.css */
+.navbar {
+  background-color: #1680d6; /* Light blue background */
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+}
+
+.admin {
+  height: 10vw; 
+  width: 10vw;  
+  border-radius: 50%; 
+  background-color: red; 
+  position: relative;
+  animation: borderAnimation 2s infinite linear; /* Animation */
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links li {
+  font-size: 1.2rem;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #ffffff;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #ff5722; /* Orange color on hover */
+}
+
+/* Admin Panel Section Layout */
+.admin-container {
+  display: flex; /* Side-by-side layout */
+  justify-content: flex-start;
+  padding: 20px;
+}
+
+.admin-sidebar {
+  background-color: #2f3b42; /* Sidebar background */
+  width: 20%; /* Sidebar width */
+  color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.admin-sidebar .nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.admin-sidebar .nav-links li a {
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.admin-sidebar .nav-links li a:hover {
+  color: #ff5722;
+}
+
+/* Admin Panel Content */
+.admin-panel-content {
+  background-color: #f5f5f5; /* Light content background */
+  width: 75%;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Elements Styling */
+.admin-panel-form {
+  background-color: #333;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.admin-panel-form input,
+.admin-panel-form select {
+  background-color: #444;
+  color: white;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.admin-panel-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 1rem;
+  color: rgb(181, 9, 9);
+}
